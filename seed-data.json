@@ -1,0 +1,311 @@
+{
+ "destinations": [
+  {
+   "slug": "uk",
+   "name": "UK",
+   "intro": "The UK has famous universities, shorter degrees and a student visa process we know well. We have had zero UK student visa refusals.",
+   "why": "Bachelor's degrees usually take 3 years, and many master's degrees take 1. Shorter degrees can mean a lower total cost.\nGlobally respected universities, including the Russell Group.\nA route for every stage: foundation programmes after O levels, international year one after AS levels and direct entry after A levels.\nA graduate work visa after you finish your degree.",
+   "uni": "",
+   "prog": "Can I go after AS levels?|Yes. Many UK universities offer international year one programmes after AS levels, and your degree is still 3 years in total.\nDo I need IELTS?|Most UK universities ask for an English test, but some accept alternatives. We'll check for your course.\nWhat is UCAS?|It's the online system you use to apply to UK bachelor's degrees. We'll guide you through it.",
+   "ug": "",
+   "pg": "",
+   "entry": "",
+   "tuition": "",
+   "schol": "Chevening is the UK government's fully funded master's scholarship. Many universities also give their own awards, and our students have won them at universities including Exeter and Royal Holloway.",
+   "visa": "",
+   "app": "UCAS: we guide you through your five choices, your personal statement and your reference.\nScholarships: we find them and help you apply.\nVisa: we file it and prepare you for it.",
+   "status": "published"
+  },
+  {
+   "slug": "usa",
+   "name": "USA",
+   "intro": "Thinking of studying in the USA? Book a free consultation to talk through universities, scholarships and your student visa.",
+   "why": "",
+   "uni": "",
+   "prog": "",
+   "ug": "",
+   "pg": "",
+   "entry": "",
+   "tuition": "",
+   "schol": "",
+   "visa": "",
+   "app": "Applications: we guide you through every application, check every document and submit on time.\nScholarships: we find them and help you apply.\nVisa: we file it and prepare you for it.",
+   "status": "published"
+  },
+  {
+   "slug": "canada",
+   "name": "Canada",
+   "intro": "Thinking of studying in Canada? Book a free consultation to talk through universities, scholarships and your student visa.",
+   "why": "",
+   "uni": "",
+   "prog": "",
+   "ug": "",
+   "pg": "",
+   "entry": "",
+   "tuition": "",
+   "schol": "",
+   "visa": "",
+   "app": "Applications: we guide you through every application, check every document and submit on time.\nScholarships: we find them and help you apply.\nVisa: we file it and prepare you for it.",
+   "status": "published"
+  },
+  {
+   "slug": "australia",
+   "name": "Australia",
+   "intro": "Thinking of studying in Australia? Book a free consultation to talk through universities, scholarships and your student visa.",
+   "why": "",
+   "uni": "",
+   "prog": "",
+   "ug": "",
+   "pg": "",
+   "entry": "",
+   "tuition": "",
+   "schol": "",
+   "visa": "",
+   "app": "Applications: we guide you through every application, check every document and submit on time.\nScholarships: we find them and help you apply.\nVisa: we file it and prepare you for it.",
+   "status": "published"
+  },
+  {
+   "slug": "malaysia",
+   "name": "Malaysia",
+   "intro": "Thinking of studying in Malaysia? Book a free consultation to talk through universities, scholarships and your student visa.",
+   "why": "",
+   "uni": "",
+   "prog": "",
+   "ug": "",
+   "pg": "",
+   "entry": "",
+   "tuition": "",
+   "schol": "",
+   "visa": "",
+   "app": "Applications: we guide you through every application, check every document and submit on time.\nScholarships: we find them and help you apply.\nVisa: we file it and prepare you for it.",
+   "status": "published"
+  },
+  {
+   "slug": "uae",
+   "name": "UAE",
+   "intro": "Thinking of studying in the UAE? Book a free consultation to talk through universities, scholarships and your student visa.",
+   "why": "",
+   "uni": "",
+   "prog": "",
+   "ug": "",
+   "pg": "",
+   "entry": "",
+   "tuition": "",
+   "schol": "",
+   "visa": "",
+   "app": "Applications: we guide you through every application, check every document and submit on time.\nScholarships: we find them and help you apply.\nVisa: we file it and prepare you for it.",
+   "status": "published"
+  }
+ ],
+ "faqs": [
+  {
+   "category": "Getting started",
+   "question": "Is the first consultation really free?",
+   "answer": "Yes. There's no pressure to sign up.",
+   "sort": 0,
+   "status": "published"
+  },
+  {
+   "category": "Getting started",
+   "question": "What do you charge after that?",
+   "answer": "We'll explain our fees clearly before you register.",
+   "sort": 1,
+   "status": "published"
+  },
+  {
+   "category": "Countries",
+   "question": "Which countries do you cover?",
+   "answer": "The UK, USA, Canada, Australia, Malaysia and the UAE.",
+   "sort": 2,
+   "status": "published"
+  },
+  {
+   "category": "Grades and routes",
+   "question": "Can I study abroad after O levels?",
+   "answer": "Often, yes, through foundation programmes. We'll tell you what fits.",
+   "sort": 3,
+   "status": "published"
+  },
+  {
+   "category": "Grades and routes",
+   "question": "Can I go after AS levels?",
+   "answer": "Many universities offer international year one programmes after AS levels. In the UK, your degree is still 3 years in total.",
+   "sort": 4,
+   "status": "published"
+  },
+  {
+   "category": "Grades and routes",
+   "question": "My grades aren't perfect. Do I still have a chance?",
+   "answer": "Probably. Universities look at your essays, activities and story too.",
+   "sort": 5,
+   "status": "published"
+  },
+  {
+   "category": "Offers and visas",
+   "question": "Can you guarantee an offer or a visa?",
+   "answer": "No honest consultancy can. We make your application and interview as strong as possible.",
+   "sort": 6,
+   "status": "published"
+  },
+  {
+   "category": "Offers and visas",
+   "question": "I already have an offer. Can you help with my visa?",
+   "answer": "Yes. Bring your offer letter and we'll handle it.",
+   "sort": 7,
+   "status": "published"
+  },
+  {
+   "category": "Scholarships",
+   "question": "Can you help me find scholarships?",
+   "answer": "Yes. We find them and help you apply.",
+   "sort": 8,
+   "status": "published"
+  },
+  {
+   "category": "Getting started",
+   "question": "When should I start?",
+   "answer": "As early as you can. Early applicants get more choice of courses, scholarships and housing.",
+   "sort": 9,
+   "status": "published"
+  }
+ ],
+ "stories": [
+  {
+   "slug": "sairam-hussain",
+   "name": "Sairam Hussain",
+   "country": "USA",
+   "university": "Cornell University",
+   "programme": "",
+   "achievement": "Also accepted at NYU and UC Berkeley.",
+   "testimonial": "",
+   "image": null,
+   "featured": true,
+   "consent": false,
+   "status": "draft"
+  },
+  {
+   "slug": "ahmed-fida",
+   "name": "Ahmed Fida",
+   "country": "USA",
+   "university": "Johns Hopkins University",
+   "programme": "",
+   "achievement": "Also accepted at Seattle University and UT San Antonio.",
+   "testimonial": "",
+   "image": null,
+   "featured": true,
+   "consent": false,
+   "status": "draft"
+  },
+  {
+   "slug": "sara-badami",
+   "name": "Sara Badami",
+   "country": "UK",
+   "university": "Edinburgh and King's College London",
+   "programme": "",
+   "achievement": "Seven offers, including Edinburgh and King's College London, plus scholarships at Exeter, Leeds, University of Melbourne and Curtin.",
+   "testimonial": "",
+   "image": null,
+   "featured": true,
+   "consent": false,
+   "status": "draft"
+  },
+  {
+   "slug": "aliza-khan",
+   "name": "Aliza Khan",
+   "country": "UK",
+   "university": "King's College London",
+   "programme": "",
+   "achievement": "",
+   "testimonial": "",
+   "image": null,
+   "featured": false,
+   "consent": false,
+   "status": "draft"
+  },
+  {
+   "slug": "myra-fahd",
+   "name": "Myra Fahd",
+   "country": "UK",
+   "university": "University of Exeter",
+   "programme": "",
+   "achievement": "£10,000 scholarship.",
+   "testimonial": "",
+   "image": null,
+   "featured": false,
+   "consent": false,
+   "status": "draft"
+  },
+  {
+   "slug": "zahra-sattar",
+   "name": "Zahra Sattar",
+   "country": "USA",
+   "university": "UMass Boston",
+   "programme": "",
+   "achievement": "$20,000 a year scholarship.",
+   "testimonial": "",
+   "image": null,
+   "featured": false,
+   "consent": false,
+   "status": "draft"
+  },
+  {
+   "slug": "rohail-lari",
+   "name": "Rohail Lari",
+   "country": "USA",
+   "university": "Adelphi University",
+   "programme": "",
+   "achievement": "$20,000 scholarship.",
+   "testimonial": "",
+   "image": null,
+   "featured": false,
+   "consent": false,
+   "status": "draft"
+  },
+  {
+   "slug": "muhammad-ibne-khalid",
+   "name": "Muhammad Ibne Khalid",
+   "country": "UAE",
+   "university": "Murdoch University Dubai",
+   "programme": "",
+   "achievement": "40% off tuition.",
+   "testimonial": "",
+   "image": null,
+   "featured": false,
+   "consent": false,
+   "status": "draft"
+  }
+ ],
+ "settings": [
+  {
+   "key": "whatsapp",
+   "value": "923347883368"
+  },
+  {
+   "key": "email",
+   "value": ""
+  },
+  {
+   "key": "phone",
+   "value": ""
+  },
+  {
+   "key": "address",
+   "value": ""
+  },
+  {
+   "key": "hours",
+   "value": ""
+  }
+ ],
+ "oldFaqQuestions": [
+  "What does Academic Mark do?",
+  "Which countries can I study in?",
+  "Are scholarships guaranteed?",
+  "Do you guarantee visa approval?",
+  "What are your charges?"
+ ],
+ "hide": [
+  "germany",
+  "turkey"
+ ]
+}
